@@ -6,7 +6,7 @@ import { precontent } from "./main/precontent.js";
 const extensionInfo = await lib.init.promises.json(`${lib.assetURL}extension/谋定天下/info.json`);
 
 const extensionPackage = {
-	name: "谋定天下",
+	name: "自制武将",
 	config: {},
 	content,
 	help: {},
